@@ -233,3 +233,9 @@ a,button{transition:color .15s,background-color .15s,border-color .15s}
 .pp-help img{width:56px;height:56px}
 }
 @media (max-width:480px){.pp-steps,.pp-two{grid-template-columns:minmax(0,1fr)}}
+.pp-h3{font-size:18px;font-weight:800;color:#0B1F33;margin:28px 0 12px}
+.pp-guides{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pp-guides a{display:block;padding:14px 16px;border:1.5px solid #E3E5E8;border-radius:14px;font-weight:700;font-size:15px;color:#0B1F33}
+.pp-guides a:hover{border-color:#F26B0F}
+@media (max-width:600px){.pp-guides{grid-template-columns:minmax(0,1fr)}}
+.ft-guides{display:flex;gap:8px 20px;flex-wrap:wrap}
