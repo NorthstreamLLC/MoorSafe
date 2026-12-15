@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MoorSafe Info Packet: Specs, Tests, Installation</title>
-<meta name="description" content="The MoorSafe info packet: specifications, sizing, test results and installation for the Maine-made mooring anchor that stops chain wrap.">
+<meta name="description" content="The MoorSafe info packet: specifications, sizing, test results and installation for the Maine-made mushroom mooring anchor that resists chain wrap.">
 <link rel="canonical" href="https://moorsafe.org/info-packet">
 <meta name="robots" content="noindex, follow">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QX12M9MDHH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-QX12M9MDHH');</script>
@@ -42,124 +42,142 @@ body{padding-top:56px}
 <style>
 html,body{margin:0;padding:0;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#10202F;-webkit-font-smoothing:antialiased}
 doc-page:not(:defined){visibility:hidden}
-h1,h2,h3{margin:0;font-family:'Archivo',sans-serif;letter-spacing:-.02em;line-height:1.05}
+h1,h2,h3{margin:0;font-family:'Archivo',sans-serif;letter-spacing:-.02em;line-height:1.1}
 p{margin:0}
 a{color:#1E7A8C}a:hover{color:#F26B0F}
 img{display:block;max-width:100%}
 </style>
 </helmet>
 
-<doc-page margin="0.7in">
-  <div slot="footer" style="display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:9pt;color:#8A8378;padding:0 0 4pt;border-top:1px dashed #D5CFC2;padding-top:6pt"><span>MoorSafe · Info Packet · {{ year }}</span><span>{{ contactEmail }} · Patent pending</span></div>
+<doc-page margin="0.65in">
+  <div slot="footer" style="display:flex;justify-content:space-between;font-size:9pt;color:#6B7680;border-top:1px solid #E2E5E8;padding-top:6pt"><span>MoorSafe Info Packet · moorsafe.org</span><span>Scott Karkos · (207) 321-8130 · scott@moorsafe.org</span></div>
 
-  <!-- COVER -->
-  <section style="background:#061321;color:#fff;border-radius:10pt;padding:34pt 30pt;display:grid;gap:16pt;break-inside:avoid;margin-bottom:22pt;position:relative;overflow:hidden">
-    <div style="position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(92,184,196,.07) 0 1px,transparent 1px 28pt);pointer-events:none"></div>
-    <div style="position:relative;display:flex;justify-content:space-between;align-items:center;gap:16pt;flex-wrap:wrap">
+  <!-- PAGE 1 -->
+  <section style="background:#0B1D2E;color:#fff;border-radius:12pt;padding:24pt 26pt 22pt;display:grid;gap:14pt;break-inside:avoid;margin-bottom:18pt">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:16pt">
       <img src="/assets/logo-transparent.png" alt="MoorSafe" style="height:30pt;filter:brightness(1.6)">
-      <img src="/uploads/maine-shop.png" alt="Made in Maine" style="height:60pt">
+      <img src="/uploads/maine-shop.png" alt="Made in Maine" style="height:46pt">
     </div>
-    <div style="position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:20pt;align-items:center">
+    <div style="display:grid;grid-template-columns:1.25fr .75fr;gap:20pt;align-items:center">
       <div style="display:grid;gap:12pt">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:#5CB8C4">Info packet · Specs, tests, installation</span>
-        <h1 style="font-size:36pt;font-weight:900">The mooring anchor that <span style="color:#F26B0F">won't chain wrap.</span></h1>
-        <p style="font-size:12pt;line-height:1.5;color:#C9D6DC">A conical, patent-pending redesign of the mushroom anchor — tested at Yale Cordage, proven in Casco Bay, made in Maine.</p>
+        <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">Info packet</span>
+        <h1 style="font-size:29pt;font-weight:900">A mushroom mooring anchor designed to resist chain wrap.</h1>
+        <p style="font-size:12.5pt;line-height:1.5;color:#DDE7EA">A traditional mushroom anchor with three bars that form a cone above the stem, so the chain slides off instead of wrapping around the stem. It is set the same way as a mushroom.</p>
       </div>
-      <img src="/uploads/anchor-hero.jpg" alt="MoorSafe anchor" style="width:100%;max-height:200pt;object-fit:contain;filter:drop-shadow(0 12pt 20pt rgba(0,0,0,.5))">
+      <img src="/uploads/anchor-hero.jpg" alt="MoorSafe 400 lb mushroom mooring anchor" style="width:100%;max-height:170pt;object-fit:contain;border-radius:8pt;background:#fff">
     </div>
-    <div style="position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(92,184,196,.3);border-radius:6pt;overflow:hidden;border:1px solid rgba(92,184,196,.3)">
-      <div style="background:#0B1D2E;padding:10pt 12pt"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:15pt;color:#F26B0F">40,657 lb</div><div style="font-size:8.5pt;color:#9FB3BD">Tensile strength to failure</div></div>
-      <div style="background:#0B1D2E;padding:10pt 12pt"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:15pt">Patent pending</div><div style="font-size:8.5pt;color:#9FB3BD">U.S. design patent filed</div></div>
-      <div style="background:#0B1D2E;padding:10pt 12pt"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:15pt">Made in Maine</div><div style="font-size:8.5pt;color:#9FB3BD">Designed, built &amp; tested</div></div>
-    </div>
-  </section>
-
-  <!-- PROBLEM / SOLUTION -->
-  <section style="display:grid;gap:12pt;margin-bottom:24pt">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:#1E7A8C;font-weight:600">01 · The problem</span>
-    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">Every mushroom anchor in a soft-bottom harbor has the same flaw.</h2>
-    <p style="font-size:11pt;line-height:1.55;color:#4A5A68">The cast-iron mushroom anchor sinks into mud and gains suction over time — but its vertical stem is its weakness. As tides, currents, and wind swing a moored boat through 360°, the chain rotates around the stem. Once it catches, every cycle pulls it tighter. Effective scope shrinks, peak loads spike, mooring balls pull under at high tide, and chain or shackle failure becomes a question of when, not if.</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12pt;break-inside:avoid">
-      <div style="border:1px solid #E2DCCF;border-radius:8pt;padding:14pt;background:#FBF9F4"><img src="/assets/chain-wrap-1.png" alt="Chain wrap diagram" style="width:100%;border-radius:4pt;background:#fff"><div style="margin-top:8pt;font-family:'IBM Plex Mono',monospace;font-size:8.5pt;color:#8A8378">Traditional mushroom — the stem becomes a winch.</div></div>
-      <div style="border-radius:8pt;padding:14pt;background:#0B1D2E;color:#fff;display:grid;gap:8pt;align-content:start"><span style="font-family:'IBM Plex Mono',monospace;font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:#F26B0F">The MoorSafe fix</span><h3 style="font-size:15pt;font-weight:800">Three bars. Conical shape. Far less wrap risk.</h3><p style="font-size:10pt;line-height:1.5;color:#C9D6DC">Three symmetrically positioned bars rise from the bowl to a single point above the stem, forming a cone. The chain has nothing to catch on. The bowl still beds in, still gains suction, still holds — and tensile strength is higher than the original.</p></div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10pt">
+      <div style="background:rgba(255,255,255,.08);border-radius:8pt;padding:11pt 13pt"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17pt;color:#F26B0F">+5% tensile</div><div style="font-size:9.5pt;color:#C9D6DC;margin-top:2pt">300 lb prototype vs. a 300 lb mushroom, tested to failure</div></div>
+      <div style="background:rgba(255,255,255,.08);border-radius:8pt;padding:11pt 13pt"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17pt">28 days</div><div style="font-size:9.5pt;color:#C9D6DC;margin-top:2pt">on the seabed in Casco Bay, then pulled out</div></div>
+      <div style="background:rgba(255,255,255,.08);border-radius:8pt;padding:11pt 13pt"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17pt">Made in Maine</div><div style="font-size:9.5pt;color:#C9D6DC;margin-top:2pt">designed and built. Patent pending</div></div>
     </div>
   </section>
-
-  <!-- SPECS & SIZING -->
-  <section style="display:grid;gap:12pt;margin-bottom:24pt;break-inside:avoid">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:#1E7A8C;font-weight:600">02 · Specifications &amp; sizing</span>
-    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">Built like the original. Just smarter.</h2>
-    <table style="width:100%;border-collapse:collapse;font-size:10.5pt">
-      <thead><tr style="background:#0B1D2E;color:#fff"><th style="text-align:left;padding:8pt 10pt;font-family:'IBM Plex Mono',monospace;font-size:8.5pt;letter-spacing:.1em;font-weight:600">MODEL</th><th style="text-align:left;padding:8pt 10pt;font-family:'IBM Plex Mono',monospace;font-size:8.5pt;letter-spacing:.1em;font-weight:600">RECOMMENDED FOR</th><th style="text-align:left;padding:8pt 10pt;font-family:'IBM Plex Mono',monospace;font-size:8.5pt;letter-spacing:.1em;font-weight:600">CONDITIONS</th></tr></thead>
+  <section style="display:grid;gap:8pt">
+    <h2 style="font-size:18pt;font-weight:800;color:#0B1D2E">Summary</h2>
+    <div style="display:grid;gap:0">
+      <div style="display:grid;grid-template-columns:120pt 1fr;gap:14pt;padding:8pt 0;border-top:1px solid #E2E5E8"><strong style="font-size:12pt;color:#0B1D2E">The problem</strong><p style="font-size:11.5pt;line-height:1.5;color:#33424F">On a standard mushroom anchor, the chain can wrap around the stem as the boat swings. That shortens the scope and raises the loads on the whole mooring.</p></div>
+      <div style="display:grid;grid-template-columns:120pt 1fr;gap:14pt;padding:8pt 0;border-top:1px solid #E2E5E8"><strong style="font-size:12pt;color:#0B1D2E">The cost</strong><p style="font-size:11.5pt;line-height:1.5;color:#33424F">A mooring service has to go out and clear a wrapped chain. It's an unscheduled job, and the boat owner usually pays for it.</p></div>
+      <div style="display:grid;grid-template-columns:120pt 1fr;gap:14pt;padding:8pt 0;border-top:1px solid #E2E5E8"><strong style="font-size:12pt;color:#0B1D2E">The fix</strong><p style="font-size:11.5pt;line-height:1.5;color:#33424F">Three bars meet above the stem in a cone, so there is no straight post for the chain to catch on.</p></div>
+      <div style="display:grid;grid-template-columns:120pt 1fr;gap:14pt;padding:8pt 0;border-top:1px solid #E2E5E8;border-bottom:1px solid #E2E5E8"><strong style="font-size:12pt;color:#0B1D2E">Installation</strong><p style="font-size:11.5pt;line-height:1.5;color:#33424F">Same chain, shackles, swivel, pennant and scope as a mushroom, set the same way.</p></div>
+    </div>
+  </section>
+  <!-- PAGE 2 -->
+  <section style="break-before:page;display:grid;gap:10pt;break-inside:avoid;margin-bottom:22pt">
+    <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">1 · The problem</span>
+    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">What chain wrap is</h2>
+    <div style="display:grid;grid-template-columns:.9fr 1.1fr;gap:18pt;align-items:start;break-inside:avoid">
+      <div><img src="/assets/chain-wrap-1.png" alt="Diagram of mooring chain wrapped around the stem of a traditional mushroom anchor" style="width:100%;border:1px solid #E2E5E8;border-radius:8pt;background:#fff"><p style="margin-top:6pt;font-size:9.5pt;color:#6B7680">A standard mushroom with the chain wrapped around its stem.</p></div>
+      <div style="display:grid;gap:10pt">
+        <p style="font-size:11.5pt;line-height:1.55;color:#33424F">A mushroom anchor has a straight stem in the middle. As wind and tide swing the boat in circles, the chain can catch on the stem and wrap around it. Repeated swings can pull it tighter.</p>
+        <p style="font-size:11.5pt;line-height:1.55;color:#0B1D2E;font-weight:600">What it does:</p>
+        <ul style="margin:0;padding-left:16pt;font-size:11.5pt;line-height:1.6;color:#33424F">
+          <li>Shortens the scope of the mooring</li>
+          <li>Raises the loads on the chain, shackles and pennant</li>
+          <li>Can pull the mooring ball under at high tide</li>
+          <li>Can't be seen from the boat. It's usually found when the mooring is hauled or a diver inspects it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section style="display:grid;gap:10pt;break-inside:avoid;margin-bottom:22pt">
+    <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">2 · The fix</span>
+    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">How MoorSafe is different</h2>
+    <div style="background:#F5F5F3;border-radius:10pt;padding:16pt 18pt;display:grid;gap:8pt">
+      <p style="font-size:11.5pt;line-height:1.55;color:#33424F"><strong style="color:#0B1D2E">Three bars, one cone.</strong> Three steel bars rise and meet at a single point above the stem. With no straight post above the dish, the chain slides off as the boat swings.</p>
+      <p style="font-size:11.5pt;line-height:1.55;color:#33424F"><strong style="color:#0B1D2E">Holds like a mushroom.</strong> The dish beds into soft bottom and suction builds over time, the same as a standard mushroom.</p>
+    </div>
+  </section>
+  <section style="display:grid;gap:10pt;break-inside:avoid;">
+    <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">3 · Who we are</span>
+    <h2 style="font-size:20pt;font-weight:800;color:#0B1D2E">Designed and built in Maine</h2>
+    <p style="font-size:11.5pt;line-height:1.55;color:#33424F">MoorSafe was founded by Scott Karkos and Captain Gregory Smith (1988–2025), a Maine Maritime Academy captain with two decades of mooring service work. MoorSafe anchors are designed and built in Maine. MoorSafe has been presented to the Maine Harbor Masters Association.</p>
+  </section>
+  <!-- PAGE 3 -->
+  <section style="break-before:page;display:grid;gap:10pt;break-inside:avoid;margin-bottom:22pt">
+    <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">4 · Who it's for</span>
+    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">For mooring services and marinas</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10pt">
+      <div style="border:1px solid #E2E5E8;border-radius:10pt;padding:13pt 14pt"><h3 style="font-size:13pt;font-weight:800;color:#0B1D2E">Fewer unscheduled callouts</h3><p style="margin-top:5pt;font-size:10.5pt;line-height:1.5;color:#33424F">Clearing a wrapped chain is unplanned work outside the regular maintenance schedule. The cone removes the stem the chain wraps around.</p></div>
+      <div style="border:1px solid #E2E5E8;border-radius:10pt;padding:13pt 14pt"><h3 style="font-size:13pt;font-weight:800;color:#0B1D2E">Fewer questions about the setup</h3><p style="margin-top:5pt;font-size:10.5pt;line-height:1.5;color:#33424F">When chain wraps, the mooring service is often asked whether the mooring was set correctly. Less wrap means fewer of those questions.</p></div>
+      <div style="border:1px solid #E2E5E8;border-radius:10pt;padding:13pt 14pt"><h3 style="font-size:13pt;font-weight:800;color:#0B1D2E">Lower costs for owners</h3><p style="margin-top:5pt;font-size:10.5pt;line-height:1.5;color:#33424F">Boat owners usually pay to have wrapped chain cleared. Fewer of those visits means fewer of those charges.</p></div>
+      <div style="border:1px solid #E2E5E8;border-radius:10pt;padding:13pt 14pt"><h3 style="font-size:13pt;font-weight:800;color:#0B1D2E">Marinas that own their moorings</h3><p style="margin-top:5pt;font-size:10.5pt;line-height:1.5;color:#33424F">Wrapped chain raises the loads on a mooring. For a marina that owns its moorings, that is a risk of a boat pulling loose and hitting others.</p></div>
+    </div>
+  </section>
+  <section style="display:grid;gap:10pt;break-inside:avoid;">
+    <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">5 · Test results</span>
+    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">Two side-by-side tests</h2>
+    <p style="font-size:11.5pt;line-height:1.55;color:#33424F">Both tests put a 300 lb MoorSafe prototype against a 300 lb traditional mushroom anchor.</p>
+    <table style="width:100%;border-collapse:collapse;font-size:11pt">
+      <thead><tr style="background:#0B1D2E;color:#fff"><th style="text-align:left;padding:9pt 10pt;font-weight:600">Test</th><th style="text-align:left;padding:9pt 10pt;font-weight:600">Traditional mushroom</th><th style="text-align:left;padding:9pt 10pt;font-weight:600">MoorSafe</th></tr></thead>
       <tbody>
-        <tr style="border-bottom:1px solid #E2DCCF"><td style="padding:9pt 10pt;font-family:'Archivo',sans-serif;font-weight:800;font-size:13pt;color:#F26B0F">400 lb</td><td style="padding:9pt 10pt">Boats ~30–40 ft</td><td style="padding:9pt 10pt;color:#4A5A68">Heavier displacement or moderate exposure</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><td style="padding:11pt 10pt;vertical-align:top"><strong style="color:#0B1D2E">Strength to failure</strong><div style="font-size:9.5pt;color:#6B7680;margin-top:2pt">Yale Cordage, Saco, Maine. Pulled in tension until it broke.</div></td><td style="padding:11pt 10pt;vertical-align:top"><strong style="font-size:13pt">38,560 lb</strong><div style="font-size:9.5pt;color:#6B7680">stem broke</div></td><td style="padding:11pt 10pt;vertical-align:top"><strong style="font-size:13pt;color:#F26B0F">40,657 lb</strong><div style="font-size:9.5pt;color:#6B7680">about 5% stronger</div></td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><td style="padding:11pt 10pt;vertical-align:top"><strong style="color:#0B1D2E">Pull-out after 28 days</strong><div style="font-size:9.5pt;color:#6B7680">Casco Bay, Maine. Left on the seabed 28 days, then pulled at 3:1 scope.</div></td><td style="padding:11pt 10pt;vertical-align:top"><strong style="font-size:13pt">1,575 lb</strong><div style="font-size:9.5pt;color:#6B7680">partly buried</div></td><td style="padding:11pt 10pt;vertical-align:top"><strong style="font-size:13pt;color:#F26B0F">1,295 lb</strong><div style="font-size:9.5pt;color:#6B7680">fully buried</div></td></tr>
       </tbody>
     </table>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10pt">
-      <div style="border:1px solid #E2DCCF;border-radius:6pt;padding:10pt;background:#FBF9F4"><div style="font-family:'IBM Plex Mono',monospace;font-size:8pt;color:#8A8378;letter-spacing:.1em">MATERIAL</div><div style="font-weight:600;font-size:10.5pt;margin-top:3pt">Cast-iron base, welded steel bars</div></div>
-      <div style="border:1px solid #E2DCCF;border-radius:6pt;padding:10pt;background:#FBF9F4"><div style="font-family:'IBM Plex Mono',monospace;font-size:8pt;color:#8A8378;letter-spacing:.1em">FINISH</div><div style="font-weight:600;font-size:10.5pt;margin-top:3pt">High-visibility safety orange</div></div>
-      <div style="border:1px solid #E2DCCF;border-radius:6pt;padding:10pt;background:#FBF9F4"><div style="font-family:'IBM Plex Mono',monospace;font-size:8pt;color:#8A8378;letter-spacing:.1em">PATENT / ORIGIN</div><div style="font-weight:600;font-size:10.5pt;margin-top:3pt">Patent pending · Maine, USA</div></div>
-    </div>
-    <p style="font-size:9.5pt;color:#8A8378;line-height:1.5">Sizing depends on displacement, scope, and exposure. Pricing is by quote and excludes chain, hardware, and installation; shipping is quoted by destination. We'll confirm the right size for your mooring before you order.</p>
-  </section>
-
-  <!-- TESTS -->
-  <section style="display:grid;gap:12pt;margin-bottom:24pt">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:#1E7A8C;font-weight:600">03 · Test results</span>
-    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">Two tests. Both of them honest.</h2>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12pt;break-inside:avoid">
-      <div style="border-radius:8pt;padding:16pt;background:#0B1D2E;color:#fff;display:grid;gap:10pt;align-content:start">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:#5CB8C4">Structural · Yale Cordage, Saco, ME</span>
-        <h3 style="font-size:14pt;font-weight:800">Tensile strength to failure</h3>
-        <p style="font-size:9.5pt;line-height:1.5;color:#C9D6DC">Horizontal tensile test on a 100-ft bed rated to 1.3 million lb. A 300 lb traditional mushroom and a 300 lb MoorSafe prototype loaded in tension until failure.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt">
-          <div style="padding:8pt;border-radius:5pt;background:rgba(255,255,255,.06)"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17pt;color:#9FB3BD">38,560 lb</div><div style="font-size:8pt;color:#9FB3BD">Traditional · stem fracture</div></div>
-          <div style="padding:8pt;border-radius:5pt;background:rgba(242,107,15,.15);border:1px solid rgba(242,107,15,.5)"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17pt;color:#F26B0F">40,657 lb</div><div style="font-size:8pt;color:#F2B58C">MoorSafe · joint dislocation</div></div>
-        </div>
-        <p style="font-size:9.5pt;line-height:1.5;color:#DDE7EA;border-left:2pt solid #F26B0F;padding-left:8pt">MoorSafe outperformed the traditional anchor by roughly 5%.</p>
-      </div>
-      <div style="border-radius:8pt;padding:16pt;background:#0B1D2E;color:#fff;display:grid;gap:10pt;align-content:start">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:#5CB8C4">Field · Casco Bay, ME</span>
-        <h3 style="font-size:14pt;font-weight:800">Breakout after 28-day embedment</h3>
-        <p style="font-size:9.5pt;line-height:1.5;color:#C9D6DC">Both anchors set on the same muddy seabed for 28 days, then pulled by a lobster boat on a 75-ft chain at 3:1 scope; tension read on a 4,000 lb digital indicator.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt">
-          <div style="padding:8pt;border-radius:5pt;background:rgba(255,255,255,.06)"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17pt;color:#9FB3BD">1,575 lb</div><div style="font-size:8pt;color:#9FB3BD">Traditional · partially buried</div></div>
-          <div style="padding:8pt;border-radius:5pt;background:rgba(242,107,15,.15);border:1px solid rgba(242,107,15,.5)"><div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:17pt;color:#F26B0F">1,295 lb</div><div style="font-size:8pt;color:#F2B58C">MoorSafe · fully buried</div></div>
-        </div>
-        <p style="font-size:9.5pt;line-height:1.5;color:#DDE7EA;border-left:2pt solid #F26B0F;padding-left:8pt">Comparable breakout; MoorSafe was fully buried — holding improves as sediment consolidates.</p>
-      </div>
+    <div style="background:#F5F5F3;border-radius:10pt;padding:13pt 16pt;display:grid;gap:6pt">
+      <p style="font-size:11pt;line-height:1.55;color:#33424F"><strong style="color:#0B1D2E">Notes:</strong> MoorSafe was stronger in the tensile test. At 28 days it pulled out at a lower load, but it came up fully buried while the traditional anchor was only partly buried. A mushroom's holding builds as the sediment settles, over longer than this test ran.</p>
+      <p style="font-size:11pt;line-height:1.55;color:#33424F">The MoorSafe sold today is the 400 lb model. Full test write-ups are at moorsafe.org/solution.</p>
     </div>
   </section>
-
-  <!-- INSTALLATION -->
-  <section style="display:grid;gap:12pt;margin-bottom:24pt;break-inside:avoid">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:#1E7A8C;font-weight:600">04 · Installation</span>
-    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">Installs exactly like the anchor it replaces.</h2>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10pt">
-      <div style="border-top:3pt solid #F26B0F;padding-top:8pt"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:16pt;color:#1E7A8C">1</div><div style="font-weight:600;font-size:10.5pt;margin-top:3pt">Size it</div><p style="font-size:9.5pt;line-height:1.45;color:#4A5A68;margin-top:3pt">Match weight to boat length, displacement, scope, and exposure — or ask us.</p></div>
-      <div style="border-top:3pt solid #F26B0F;padding-top:8pt"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:16pt;color:#1E7A8C">2</div><div style="font-weight:600;font-size:10.5pt;margin-top:3pt">Rig it</div><p style="font-size:9.5pt;line-height:1.45;color:#4A5A68;margin-top:3pt">Same chain, shackles, swivel, and pennant you use today. Attach at the top eye.</p></div>
-      <div style="border-top:3pt solid #F26B0F;padding-top:8pt"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:16pt;color:#1E7A8C">3</div><div style="font-weight:600;font-size:10.5pt;margin-top:3pt">Set it</div><p style="font-size:9.5pt;line-height:1.45;color:#4A5A68;margin-top:3pt">Lower with a mooring barge or service boat, same scope and practice as a mushroom.</p></div>
-      <div style="border-top:3pt solid #F26B0F;padding-top:8pt"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:16pt;color:#1E7A8C">4</div><div style="font-weight:600;font-size:10.5pt;margin-top:3pt">Let it bed</div><p style="font-size:9.5pt;line-height:1.45;color:#4A5A68;margin-top:3pt">Holding grows as the bowl embeds. Inspect on your normal schedule, as you would any mooring.</p></div>
-    </div>
-    <p style="font-size:9.5pt;color:#8A8378;line-height:1.5">Any mooring service provider will be familiar with the process. We can recommend providers in your area.</p>
+  <!-- PAGE 4 -->
+  <section style="break-before:page;display:grid;gap:10pt;break-inside:avoid;margin-bottom:20pt">
+    <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">6 · Specifications</span>
+    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">MoorSafe 400 lb Mushroom Mooring Anchor</h2>
+    <table style="width:100%;border-collapse:collapse;font-size:11pt">
+      <tbody>
+        <tr style="border-top:1px solid #E2E5E8;border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;width:34%;color:#6B7680;font-weight:600">Weight</th><td style="padding:6pt 10pt;font-weight:600">400 lb</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;color:#6B7680;font-weight:600">Type</th><td style="padding:6pt 10pt;font-weight:600">Mushroom mooring anchor</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;color:#6B7680;font-weight:600">Material</th><td style="padding:6pt 10pt;font-weight:600">Cast-iron base, welded steel bars</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;color:#6B7680;font-weight:600">Finish</th><td style="padding:6pt 10pt;font-weight:600">Safety orange</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;color:#6B7680;font-weight:600">Sizing</th><td style="padding:6pt 10pt;font-weight:600">We size it with you for your boat and mooring</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;color:#6B7680;font-weight:600">Installation</th><td style="padding:6pt 10pt;font-weight:600">Same as a mushroom anchor</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;color:#6B7680;font-weight:600">Patent</th><td style="padding:6pt 10pt;font-weight:600">Pending (U.S.)</td></tr>
+        <tr style="border-bottom:1px solid #E2E5E8"><th style="text-align:left;padding:6pt 10pt;color:#6B7680;font-weight:600">Made in</th><td style="padding:6pt 10pt;font-weight:600">Maine, USA</td></tr>
+      </tbody>
+    </table>
   </section>
-
-  <!-- ABOUT + NEXT STEPS -->
-  <section style="display:grid;grid-template-columns:1fr 1fr;gap:14pt;break-inside:avoid">
-    <div style="display:grid;gap:10pt;align-content:start">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:#1E7A8C;font-weight:600">05 · Who we are</span>
-      <h2 style="font-size:18pt;font-weight:800;color:#0B1D2E">Designed by people who know the harbor.</h2>
-      <p style="font-size:10.5pt;line-height:1.55;color:#4A5A68">MoorSafe was founded by Scott Karkos and Captain Gregory Smith (1988–2025), a Maine Maritime Academy captain with two decades of mooring service work. We design and manufacture in Maine because the people who make our anchors are the same people whose boats depend on them.</p>
+  <section style="display:grid;gap:10pt;break-inside:avoid;margin-bottom:18pt">
+    <span style="font-size:10pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F26B0F">7 · Installation</span>
+    <h2 style="font-size:22pt;font-weight:800;color:#0B1D2E">Installation</h2>
+    <div style="display:grid;gap:0">
+      <div style="display:grid;grid-template-columns:30pt 1fr;gap:12pt;padding:7pt 0;border-top:1px solid #E2E5E8"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:18pt;color:#F26B0F">1</div><p style="font-size:11.5pt;line-height:1.5;color:#33424F"><strong style="color:#0B1D2E">Size it.</strong> Tell us about the boat and the mooring. We confirm the anchor before you order.</p></div>
+      <div style="display:grid;grid-template-columns:30pt 1fr;gap:12pt;padding:7pt 0;border-top:1px solid #E2E5E8"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:18pt;color:#F26B0F">2</div><p style="font-size:11.5pt;line-height:1.5;color:#33424F"><strong style="color:#0B1D2E">Rig it.</strong> Same chain, shackles, swivel and pennant you use today. Attach at the top eye.</p></div>
+      <div style="display:grid;grid-template-columns:30pt 1fr;gap:12pt;padding:7pt 0;border-top:1px solid #E2E5E8"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:18pt;color:#F26B0F">3</div><p style="font-size:11.5pt;line-height:1.5;color:#33424F"><strong style="color:#0B1D2E">Set it.</strong> Lower it with a mooring barge or service boat, at the same scope as a mushroom.</p></div>
+      <div style="display:grid;grid-template-columns:30pt 1fr;gap:12pt;padding:7pt 0;border-top:1px solid #E2E5E8;border-bottom:1px solid #E2E5E8"><div style="font-family:'Archivo',sans-serif;font-weight:900;font-size:18pt;color:#F26B0F">4</div><p style="font-size:11.5pt;line-height:1.5;color:#33424F"><strong style="color:#0B1D2E">Let it bed.</strong> Holding builds as it settles into the bottom. Inspect on your normal schedule.</p></div>
     </div>
-    <div style="background:linear-gradient(160deg,#F26B0F,#D65806);border-radius:8pt;padding:18pt;color:#fff;display:grid;gap:10pt;align-content:start">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;opacity:.9">Next steps</span>
-      <h2 style="font-size:18pt;font-weight:900">Put a MoorSafe on your mooring this season.</h2>
-      <div style="display:grid;gap:5pt;font-size:10.5pt;line-height:1.45">
-        <div><strong>Request a quote:</strong> moorsafe.org/contact</div>
-        <div><strong>Quote or questions:</strong> {{ contactEmail }}</div>
-        <div><strong>Web:</strong> moorsafe.org</div>
+    <p style="font-size:10.5pt;line-height:1.5;color:#6B7680">The process is the same as for a mushroom anchor. We can recommend installers in your area.</p>
+  </section>
+  <section style="background:#F26B0F;color:#fff;border-radius:12pt;padding:16pt 20pt;display:grid;grid-template-columns:auto 1fr;gap:18pt;align-items:center;break-inside:avoid">
+    <img src="/assets/scott.jpg?v=2" alt="Scott Karkos, founder of MoorSafe" style="width:72pt;height:72pt;border-radius:50%;object-fit:cover;border:3pt solid rgba(255,255,255,.6)">
+    <div style="display:grid;gap:6pt">
+      <h2 style="font-size:19pt;font-weight:900">Get a quote or ask a question</h2>
+      <p style="font-size:11.5pt;line-height:1.5">Talk to Scott Karkos, founder.</p>
+      <div style="display:grid;gap:3pt;font-size:12pt;font-weight:600;line-height:1.4">
+        <div>(207) 321-8130</div>
+        <div>scott@moorsafe.org</div>
+        <div>moorsafe.org/contact</div>
       </div>
-      <p style="font-size:9pt;opacity:.9;line-height:1.45">Harbormasters and mooring services: ask about fleet pricing and association presentations.</p>
+      <p style="font-size:10pt;line-height:1.45;opacity:.92">Pricing is by quote and excludes chain, hardware and installation. Shipping is quoted by destination. Fleet pricing for mooring services, marinas and harbors.</p>
     </div>
   </section>
 </doc-page>
